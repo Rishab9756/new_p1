@@ -1,0 +1,11 @@
+<!doctype html><meta charset="utf-8"><title>JointScout report</title>
+<style>body{margin:5% auto;width:90%;max-width:960px;color:#152946;font:17px system-ui}
+header{background:#122642;color:white;padding:28px;border-radius:12px}
+b{color:#70e3cf;letter-spacing:3px}table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:12px;border-bottom:1px solid #ccd9df;overflow-wrap:anywhere}
+th{background:#edf5f6}h2{margin-top:36px}</style>
+<header><b>JOINTSCOUT / URDF</b><h1>Bench gripper</h1>
+3 links · 2 joints · Root candidates mount, right</header>
+<h2>3 findings</h2><table><tr><th>Code</th><th>Item</th><th>Message</th></tr><tr><td>LINK</td><td>jaw_right</td><td>Check both link names in mount → rigth</td></tr><tr><td>AXIS</td><td>jaw_right</td><td>Use three finite components with unit length</td></tr><tr><td>ROOT</td><td>robot</td><td>Expected one root link, found 2</td></tr></table>
+<h2>Connections</h2><table><tr><th>Parent</th><th>Joint</th><th>Type</th><th>Child</th></tr><tr><td>mount</td><td>jaw_left</td><td>prismatic</td><td>left</td></tr><tr><td>mount</td><td>jaw_right</td><td>prismatic</td><td>rigth</td></tr></table>
+<p>Structural checks only. Verify motion and physical parameters separately.</p>

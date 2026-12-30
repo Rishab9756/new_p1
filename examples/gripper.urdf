@@ -1,0 +1,15 @@
+<robot name="Bench gripper">
+  <link name="mount"/>
+  <link name="left"/>
+  <link name="right"/>
+  <joint name="jaw_left" type="prismatic">
+    <parent link="mount"/><child link="left"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="0" upper="0.04" effort="20" velocity="0.1"/>
+  </joint>
+  <joint name="jaw_right" type="prismatic">
+    <parent link="mount"/><child link="right"/>
+    <axis xyz="0 -1 0"/>
+    <limit lower="0" upper="0.04" effort="20" velocity="0.1"/>
+  </joint>
+</robot>
